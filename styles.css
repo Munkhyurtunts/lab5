@@ -1,0 +1,284 @@
+:root {
+  --c-dark-navy: #13124f;
+  --c-navy: #1b1b6c;
+  --c-purple: #352ba5;
+  --c-pink: #f61067;
+  --c-green: #2ad392;
+  --c-gray: #9090a5;
+  --c-white: #ffffff;
+
+  --page-width: 1150px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Lato", sans-serif;
+  background: #f5f5f5;
+  color: #333333;
+}
+
+.inner {
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.top-bar {
+  background: var(--c-dark-navy);
+  color: var(--c-white);
+}
+
+.top-bar .inner {
+  height: 60px;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 700;
+}
+
+.logo span {
+  font-size: 0.8rem;
+}
+
+.hero {
+  background: var(--c-navy);
+  color: var(--c-white);
+  padding: 70px 0;
+}
+
+.hero-inner h1 {
+  margin: 0 0 12px;
+  font-size: 3rem;
+}
+
+.hero-inner p {
+  margin: 0 0 24px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 26px;
+  border-radius: 2px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn-primary {
+  background: var(--c-pink);
+  color: var(--c-white);
+}
+
+.btn-outline {
+  background: var(--c-white);
+  color: var(--c-navy);
+  border: 2px solid var(--c-navy);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.content-wrap {
+  background: var(--c-white);
+}
+
+.main {
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 3fr 1.2fr;
+  column-gap: 40px;
+  align-items: flex-start;
+}
+
+.content h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  font-size: 2rem;
+}
+
+.content p {
+  margin-top: 0;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.video {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  margin: 24px 0;
+}
+
+.video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.alert {
+  margin-top: 12px;
+  padding: 12px 16px;
+  background: var(--c-gray);
+  color: var(--c-white);
+  font-size: 0.9rem;
+}
+
+.sidebar {
+  width: 100%;
+}
+
+.card {
+  margin-bottom: 24px;
+  border: 1px solid #e0e0e0;
+}
+
+.card-header {
+  background: var(--c-pink);
+  color: var(--c-white);
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  text-transform: uppercase;
+}
+
+.badge {
+  background: var(--c-purple);
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+}
+
+.card-body {
+  padding: 14px 16px 18px;
+}
+
+.card-messages .card-body {
+  background: #4c4f73;
+  color: var(--c-white);
+}
+
+.card-messages h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.card-messages .small {
+  font-size: 0.9rem;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.card-messages input {
+  width: 100%;
+  padding: 8px 10px;
+  border: none;
+  border-bottom: 2px solid var(--c-pink);
+  background: transparent;
+  color: var(--c-white);
+  margin-bottom: 12px;
+}
+
+.card-messages input::placeholder {
+  color: #c1c3de;
+}
+
+.card-messages .tiny {
+  font-size: 0.75rem;
+  color: #c1c3de;
+  margin-top: 10px;
+}
+
+.card-vote .card-body {
+  background: var(--c-white);
+  color: #333333;
+}
+
+.card-vote p {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+
+.progress {
+  width: 100%;
+  height: 10px;
+  background: #f1f1f1;
+  margin-bottom: 14px;
+}
+
+.progress-fill {
+  width: 70%;
+  height: 100%;
+  background: var(--c-green);
+}
+
+.vote-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.footer {
+  background: var(--c-dark-navy);
+  color: var(--c-white);
+  font-size: 0.8rem;
+  padding: 10px 0;
+  margin-top: 0;
+}
+
+.footer-inner {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+@media (max-width: 992px) {
+  .hero {
+    padding: 50px 0;
+  }
+
+  .hero-inner h1 {
+    font-size: 2.4rem;
+  }
+
+  .main {
+    grid-template-columns: 1fr;
+    row-gap: 30px;
+    padding: 30px 24px 34px;
+  }
+}
+
+@media (max-width: 600px) {
+  .inner {
+    padding: 0 16px;
+  }
+
+  .hero-inner {
+    padding: 0 16px;
+  }
+
+  .hero-inner h1 {
+    font-size: 2rem;
+  }
+
+  .main {
+    padding: 24px 16px 28px;
+  }
+
+  .vote-grid {
+    grid-template-columns: 1fr;
+  }
+}
